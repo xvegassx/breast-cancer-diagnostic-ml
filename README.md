@@ -1,6 +1,6 @@
 # Classificação Diagnóstica de Neoplasias Mamárias
 
-Olá! Sou **Larissa Oliveira Nunes**, estudante do 5º ano de **Farmácia na Unicesumar**. Este projeto faz parte dos meus estudos em Bioinformática e Ciência de Dados Aplicada à Saúde, onde busco integrar o conhecimento clínico farmacêutico com algoritmos de Machine Learning.
+Olá! Sou **Vegas Oliveira Nunes**, estudante do 5º ano de **Farmácia na Unicesumar**. Este projeto faz parte dos meus estudos em Bioinformática e Ciência de Dados Aplicada à Saúde, onde busco integrar o conhecimento clínico farmacêutico com algoritmos de Machine Learning.
 
 ## Objetivo do Projeto
 O objetivo deste trabalho é desenvolver um modelo de classificação capaz de diferenciar tumores mamários entre **Malignos** e **Benignos**. O foco principal não é apenas a acurácia geral, mas sim a **Sensibilidade Clínica (Recall)**.
